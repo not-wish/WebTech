@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form 2</title>
+  </head>
+  <body>
+    <div>
+      <h1>Sign Up</h1>
+      <form action="">
+        <fieldset>
+          <legend>Your Basic Info</legend>
+          <label for="name">Name</label>
+          <input type="text" name="name" id="name" placeholder="Name" />
+          <label for="email">Email</label>
+          <input type="email" name="email" id="email" placeholder="Email" />
+          <label for="password">Password</label>
+          <input type="password" name="pass" id="pass" placeholder="Password" />
+        </fieldset>
+
+        <label for="age">Age</label>
+        <input type="radio" name="Under 13" id="age" value="low" />
+        <label for="Under 13">Under 13</label>
+        <input type="radio" name="Over 13" id="age" value="high" />
+        <label for="Over 13">Over 13</label>
+
+        <fieldset>
+          <legend>Your Profile</legend>
+          <label for="bio">Your Bio</label>
+          <textarea name="bio" id="bio"></textarea>
+          <label for="jobrole">Job Role:</label>
+          <select name="jobrole" id="jobrole">
+            <option value="front">Front-End Developer</option>
+            <option value="back">Back-End Developer</option>
+            <option value="full">Full Stack Developer</option>
+          </select>
+
+          <label>Interest:</label>
+          <input
+            type="checkbox"
+            name="developement"
+            id="interest"
+            value="developement" />
+          <label for="developement">Developement</label>
+          <input type="checkbox" name="design" id="interest" value="design" />
+          <label for="design">Design</label>
+          <input
+            type="checkbox"
+            name="business"
+            id="interest"
+            value="business" />
+          <label for="business">Business</label>
+        </fieldset>
+
+        <button type="submit">Sign Up</button>
+      </form>
+    </div>
+  </body>
+</html>

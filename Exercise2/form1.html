@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form 1</title>
+    <style></style>
+  </head>
+  <body>
+    <div>
+      <h1>Responsive Registration Form</h1>
+
+      <form>
+        <label for="email"></label>
+
+        <div class="input-container">
+          <i class="fa"></i>
+          <input type="email" name="email" id="email" placeholder="Email" />
+        </div>
+        <div class="input-container">
+          <i class="fa"></i>
+          <input
+            type="password"
+            name="password"
+            id="password"
+            placeholder="Password" />
+        </div>
+        <div class="input-container">
+          <i class="fa"></i>
+          <input
+            type="password"
+            name="repassword"
+            id="repassword"
+            placeholder="Re-Type Password" />
+        </div>
+        <div class="name-box">
+          <div class="input-container">
+            <i class="fa"></i>
+            <input
+              type="text"
+              name="first_name"
+              id="first_name"
+              placeholder="First Name" />
+          </div>
+          <div class="input-container">
+            <i class="fa"></i>
+            <input
+              type="text"
+              name="last_name"
+              id="last_name"
+              placeholder="Last Name" />
+          </div>
+        </div>
+
+        <select name="country" id="country">
+          <option value="">Select a Country</option>
+          <option value="">India</option>
+          <option value="">Pakistan</option>
+          <option value="">Bangladesh</option>
+        </select>
+
+        <input type="checkbox" name="t_c" id="t_c" value="t_c" />
+        <label for="t_c">I agree with terms and conditions</label>
+        <input
+          type="checkbox"
+          name="newsletter"
+          id="newsletter"
+          value="newsletter" />
+        <label for="newsletter">I want to receive the newsletter</label>
+
+        <button type="submit">Register</button>
+      </form>
+    </div>
+  </body>
+</html>
